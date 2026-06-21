@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio-safe preview master data VBA Excel</title>
+  <desc id="desc">Rekonstruksi visual spreadsheet master data lama dengan data disamarkan untuk portfolio.</desc>
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect width="1280" height="52" fill="#118044"/>
+  <text x="68" y="34" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="18">AutoSave</text>
+  <text x="170" y="34" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="18">SD.xlsx</text>
+  <rect x="470" y="8" width="348" height="36" rx="4" fill="#d9f3e5"/>
+  <text x="510" y="32" fill="#166534" font-family="Segoe UI, Arial, sans-serif" font-size="18">Search</text>
+  <rect x="0" y="52" width="1280" height="42" fill="#f8f8f8"/>
+  <text x="18" y="80" fill="#333" font-family="Segoe UI, Arial, sans-serif" font-size="16">File</text>
+  <text x="72" y="80" fill="#333" font-family="Segoe UI, Arial, sans-serif" font-size="16">Home</text>
+  <text x="140" y="80" fill="#333" font-family="Segoe UI, Arial, sans-serif" font-size="16">Insert</text>
+  <text x="204" y="80" fill="#333" font-family="Segoe UI, Arial, sans-serif" font-size="16">Page Layout</text>
+  <text x="318" y="80" fill="#333" font-family="Segoe UI, Arial, sans-serif" font-size="16">Formulas</text>
+  <rect x="0" y="94" width="1280" height="60" fill="#fff" stroke="#d0d5dd"/>
+  <text x="22" y="130" fill="#333" font-family="Segoe UI, Arial, sans-serif" font-size="16">Quick Print</text>
+  <rect x="18" y="170" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+  <text x="24" y="190" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="14">Q23</text>
+  <rect x="120" y="170" width="1020" height="28" fill="#fff" stroke="#cbd5e1"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#111827">
+    <text x="52" y="224">A</text><text x="142" y="224">B</text><text x="252" y="224">C</text><text x="362" y="224">D</text><text x="472" y="224">E</text><text x="602" y="224">H</text><text x="728" y="224">J</text><text x="842" y="224">K</text><text x="946" y="224">M</text><text x="1052" y="224">Q</text>
+  </g>
+  <rect x="22" y="250" width="1210" height="34" fill="#4aaed2"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#000">
+    <text x="46" y="273">No</text>
+    <text x="138" y="273">No Resi</text>
+    <text x="286" y="273">NPSN</text>
+    <text x="402" y="273">DIREKTORAT</text>
+    <text x="586" y="273">SEKOLAH</text>
+    <text x="794" y="273">NO LDP</text>
+    <text x="910" y="273">TERMIN</text>
+    <text x="1030" y="273">STATUS</text>
+  </g>
+  <g stroke="#111827" stroke-width="1">
+    <path d="M22 250H1232"/>
+    <path d="M22 284H1232"/>
+    <path d="M22 318H1232"/>
+    <path d="M22 352H1232"/>
+    <path d="M22 386H1232"/>
+    <path d="M22 420H1232"/>
+    <path d="M22 454H1232"/>
+    <path d="M22 488H1232"/>
+    <path d="M22 522H1232"/>
+    <path d="M22 556H1232"/>
+    <path d="M22 590H1232"/>
+    <path d="M22 250V590"/>
+    <path d="M108 250V590"/>
+    <path d="M248 250V590"/>
+    <path d="M384 250V590"/>
+    <path d="M548 250V590"/>
+    <path d="M788 250V590"/>
+    <path d="M904 250V590"/>
+    <path d="M1022 250V590"/>
+    <path d="M1232 250V590"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#111827">
+    <text x="48" y="307">1</text><text x="126" y="307">10092009******37</text><text x="266" y="307">202****</text><text x="402" y="307">SD</text><text x="562" y="307">SD NEGERI SAMPLE</text><text x="798" y="307">UN00000134</text><text x="916" y="307">TERMIN 1</text><text x="1032" y="307">DONE</text>
+    <text x="48" y="341">2</text><text x="126" y="341">10092008******93</text><text x="266" y="341">201****</text><text x="402" y="341">SD</text><text x="562" y="341">SDN DATA DUMMY</text><text x="798" y="341">UN00000134</text><text x="916" y="341">TERMIN 1</text><text x="1032" y="341">DONE</text>
+    <text x="48" y="375">3</text><text x="126" y="375">10092008******94</text><text x="266" y="375">201****</text><text x="402" y="375">SD</text><text x="562" y="375">SDS GARUDA</text><text x="798" y="375">UN00000134</text><text x="916" y="375">TERMIN 1</text><text x="1032" y="375">DONE</text>
+    <text x="48" y="409">4</text><text x="126" y="409">10092008******99</text><text x="266" y="409">201****</text><text x="402" y="409">SD</text><text x="562" y="409">SD NEGERI SAMPLE</text><text x="798" y="409">UN00000196</text><text x="916" y="409">TERMIN 1</text><text x="1032" y="409">DONE</text>
+    <text x="48" y="443">5</text><text x="126" y="443">10092008******03</text><text x="266" y="443">201****</text><text x="402" y="443">SD</text><text x="562" y="443">DATA DISEMBUNYIKAN</text><text x="798" y="443">UN00000196</text><text x="916" y="443">TERMIN 1</text><text x="1032" y="443">DONE</text>
+    <text x="48" y="477">6</text><text x="126" y="477">10092008******04</text><text x="266" y="477">201****</text><text x="402" y="477">SD</text><text x="562" y="477">DATA DISEMBUNYIKAN</text><text x="798" y="477">UN00000196</text><text x="916" y="477">TERMIN 1</text><text x="1032" y="477">DONE</text>
+    <text x="48" y="511">7</text><text x="126" y="511">10092008******05</text><text x="266" y="511">201****</text><text x="402" y="511">SD</text><text x="562" y="511">DATA DISEMBUNYIKAN</text><text x="798" y="511">UN00000196</text><text x="916" y="511">TERMIN 1</text><text x="1032" y="511">DONE</text>
+  </g>
+  <rect x="0" y="636" width="1280" height="42" fill="#f8f8f8" stroke="#d0d5dd"/>
+  <rect x="90" y="634" width="60" height="44" fill="#fff" stroke="#cbd5e1"/>
+  <text x="112" y="662" fill="#118044" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">SD</text>
+  <rect x="1010" y="640" width="210" height="18" rx="9" fill="#9ca3af"/>
+</svg>

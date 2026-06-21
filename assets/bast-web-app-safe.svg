@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio-safe preview aplikasi pencarian BAST fisik</title>
+  <desc id="desc">Rekonstruksi visual aplikasi pencarian BAST fisik dengan data yang disamarkan untuk portfolio.</desc>
+  <rect width="1280" height="720" fill="#eef3f8"/>
+  <rect x="86" y="38" width="1108" height="176" rx="12" fill="#fff" stroke="#d9e3ef"/>
+  <text x="116" y="122" fill="#145bd7" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Pencarian BAST Fisik</text>
+  <text x="116" y="158" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="18">Sistem pemindai dokumen otomatis</text>
+  <circle cx="960" cy="91" r="23" fill="#f1f5f9"/>
+  <circle cx="1015" cy="91" r="23" fill="#f1f5f9"/>
+  <circle cx="1070" cy="91" r="23" fill="#f1f5f9"/>
+  <rect x="890" y="117" width="252" height="76" rx="8" fill="#ecfdf5" stroke="#34d399"/>
+  <text x="924" y="148" fill="#047857" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Database Tersimpan</text>
+  <text x="924" y="173" fill="#047857" font-family="Segoe UI, Arial, sans-serif" font-size="15">Data operasional dimuat</text>
+  <rect x="86" y="248" width="350" height="190" rx="12" fill="#fff" stroke="#d9e3ef"/>
+  <text x="116" y="304" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">2. Scan Barcode Di Sini</text>
+  <rect x="116" y="324" width="286" height="58" rx="8" fill="#fff" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="140" y="362" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="24">SCAN BARCODE DISINI...</text>
+  <text x="116" y="404" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="14">Otomatis mencari setelah scanner menekan Enter</text>
+  <rect x="86" y="464" width="350" height="86" rx="8" fill="#d1fae5"/>
+  <text x="130" y="512" fill="#047857" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">BERHASIL: Menemukan data</text>
+  <text x="200" y="540" fill="#065f46" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">BARCODE SESUAI</text>
+  <rect x="470" y="248" width="724" height="334" rx="12" fill="#fff" stroke="#d9e3ef"/>
+  <text x="500" y="305" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Hasil Pencarian Terakhir</text>
+  <rect x="982" y="276" width="130" height="38" rx="19" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="1002" y="301" fill="#145bd7" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Total Scan: 2</text>
+  <rect x="500" y="352" width="295" height="86" rx="8" fill="#eaf2fb"/>
+  <rect x="822" y="352" width="295" height="86" rx="8" fill="#fff3e8"/>
+  <rect x="500" y="466" width="295" height="86" rx="8" fill="#e9fbf3"/>
+  <rect x="822" y="466" width="295" height="86" rx="8" fill="#f7f0ff"/>
+  <text x="530" y="390" fill="#145bd7" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">NO. URUT</text>
+  <text x="530" y="423" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">14</text>
+  <text x="852" y="390" fill="#f97316" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">TERMIN</text>
+  <text x="852" y="423" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">TERMIN 1</text>
+  <text x="530" y="505" fill="#059669" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">RESI</text>
+  <text x="530" y="536" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800">10092008******72</text>
+  <text x="852" y="505" fill="#9333ea" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">DIREKTORAT</text>
+  <text x="852" y="536" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800">SD</text>
+  <rect x="470" y="608" width="724" height="76" rx="10" fill="#fff" stroke="#d9e3ef"/>
+  <text x="500" y="648" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Riwayat Scan Sesi Ini</text>
+  <rect x="760" y="628" width="136" height="34" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="786" y="651" fill="#145bd7" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Cek Belum Scan</text>
+  <rect x="916" y="628" width="112" height="34" rx="6" fill="#fff1f2" stroke="#fca5a5"/>
+  <text x="948" y="651" fill="#dc2626" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Bersihkan</text>
+  <rect x="1042" y="628" width="118" height="34" rx="6" fill="#ecfdf5" stroke="#86efac"/>
+  <text x="1064" y="651" fill="#047857" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Download Excel</text>
+</svg>
