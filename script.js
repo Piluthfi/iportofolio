@@ -64,28 +64,38 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
 
 const observerOptions = {
   root: null,
-  rootMargin: "-50px",
-  threshold: 0.1
+  rootMargin: "0px",
+  threshold: 0.01
 };
 
-const observer = new IntersectionObserver((entries, observer) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("is-visible");
-      observer.unobserve(entry.target);
-    }
-  });
-}, observerOptions);
+const revealSection = (section) => {
+  section.classList.add("reveal-up");
+
+  if (!("IntersectionObserver" in window)) {
+    section.classList.add("is-visible");
+    return;
+  }
+
+  observer.observe(section);
+};
+
+const observer = "IntersectionObserver" in window
+  ? new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions)
+  : null;
 
 document.addEventListener("DOMContentLoaded", () => {
   const revealElements = document.querySelectorAll(
     ".section-shell, .site-footer, .skill-card, .experience-card, .evidence-card, .proposal-proof"
   );
 
-  revealElements.forEach((el) => {
-    el.classList.add("reveal-up");
-    observer.observe(el);
-  });
+  revealElements.forEach(revealSection);
 
   const heroElements = document.querySelectorAll(
     ".portfolio-title, .hero h1, .hero-subtitle, .hero-intro, .recruiter-summary, .hero-metrics, .hero-actions"
